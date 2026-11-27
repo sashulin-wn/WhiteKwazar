@@ -37,8 +37,9 @@ Telegram-каналы (TELEGRAM_CHANNELS) — из постов берутся �
 подписки wlunlocker/vpn-configs (WL_*, берутся последние изменённые файлы по дате коммита);
 для них пишется отдельный results/wlunlocker.txt, а их конфиги участвуют и в общих списках.
 
-Название сервера строится по гео: GEO_BASIS="exit" — страна выходного IP, "server" — страна
-самого сервера, "both" (по умолчанию) — страна выхода + метка страны сервера при расхождении.
+Название сервера — ровно одна страна и город, без пояснений в скобках: GEO_BASIS="exit"
+(по умолчанию) берёт страну/город выходного IP (их видит целевой сайт), GEO_BASIS="server" —
+страну/город самого сервера (по его IP).
 
 Проверка идёт с того места, где запущен скрипт (на GitHub — США, не Россия).
 ru_servers.txt: российские серверы (по IP) без порога скорости (из США их скорость не показательна)
@@ -69,7 +70,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import parse_qs, quote, unquote, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urlencode, urlsplit
 
 # ============================ НАСТРОЙКИ ============================
 DEFAULT_SOURCE = "https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/1.txt"
@@ -224,9 +225,9 @@ GEO_CACHE_NAME = "geo_cache.json"
 # Страна принимается, если с ней согласны минимум GEO_MIN_AGREE источников.
 GEO_SOURCES = [x.strip() for x in os.getenv("GEO_SOURCES", "ipapi,geojs").split(",") if x.strip()]
 GEO_MIN_AGREE = int(os.getenv("GEO_MIN_AGREE", "2"))
-# Что писать в названии: "exit" — страну выходного IP (как раньше), "server" — страну самого
-# сервера (по его IP), "both" — страну выхода + метку страны сервера, если они различаются.
-GEO_BASIS = os.getenv("GEO_BASIS", "both").strip().lower()
+# Что писать в названии: "exit" — страну/город выходного IP (по умолчанию; это то, что видит
+# целевой сайт), "server" — страну/город самого сервера по его IP. Ровно одна пара, без скобок.
+GEO_BASIS = os.getenv("GEO_BASIS", "exit").strip().lower()
 # Сколько источников должны совпасть по городу, чтобы его писать (0/1 — достаточно одного).
 GEO_CITY_MIN_AGREE = int(os.getenv("GEO_CITY_MIN_AGREE", "1"))
 # Выходные IP меняются чаще серверных: для них отдельный, более короткий TTL кэша.
@@ -905,21 +906,30 @@ def _geo_label(country: str, city: str = "") -> str:
     return text
 
 
-def format_clean_proxy(
-    line: str, country: str, city: str = "", server_country: str = "", server_city: str = ""
-) -> str:
-    """Название сервера: флаг + страна (+ город). Без пинга и протокола.
+def _ssr_with_name(line: str, name: str) -> str:
+    """SSR: название (remarks) закодировано внутри base64 — переписываем его, сохраняя остальное."""
+    try:
+        body = line.split("://", 1)[1].split("#", 1)[0]
+        decoded = b64decode_loose(body)
+        main, _, query = decoded.partition("/?")
+        if not query:
+            return line
+        params = parse_qs(query, keep_blank_values=True)
+        params["remarks"] = [base64.urlsafe_b64encode(name.encode("utf-8")).decode("ascii").rstrip("=")]
+        new_query = urlencode({key: values[0] for key, values in params.items()})
+        payload = base64.urlsafe_b64encode(f"{main}/?{new_query}".encode("utf-8")).decode("ascii").rstrip("=")
+        return f"ssr://{payload}"
+    except Exception:
+        return line
 
-    При GEO_BASIS="both" и расхождении стран добавляется метка страны самого сервера:
-    "🇷🇺 Russia, Moscow (сервер 🇳🇱 Netherlands)".
-    """
+
+def format_clean_proxy(line: str, country: str, city: str = "") -> str:
+    """Название сервера: флаг + страна (+ город). Без пинга, протокола и пояснений в скобках."""
     name = _geo_label(country, city)
-    if GEO_BASIS == "both" and server_country and server_country != "XX" and server_country != country:
-        name += f" (сервер {_geo_label(server_country, server_city)})"
 
     scheme = get_scheme(line)
     if scheme == "ssr":
-        return line
+        return _ssr_with_name(line, name)
     if scheme == "vmess":
         try:
             prefix, payload = line.split("://", 1)
@@ -2264,8 +2274,8 @@ def apply_geo(working: list[dict]) -> tuple[list[dict] | None, dict]:
         key = item["exit_ip"] if is_ip(item.get("exit_ip") or "") else item["ip"]
         item["geo_key"] = key if is_ip(key) else ""
         rk = rank_key(item)
-        # Узнаём гео и для выходного IP, и для IP самого сервера: при GEO_BASIS="both"
-        # в названии показываются обе страны, а для выбора базы нужны оба ответа.
+        # Узнаём гео и для выходного IP, и для IP самого сервера: при GEO_BASIS="server"
+        # в название идёт страна сервера, а при "exit" — страна выхода.
         # При GEO_BASIS="exit" лишние запросы не делаем (поведение как раньше, без доп. нагрузки).
         candidates = (item["geo_key"],) if GEO_BASIS == "exit" else (item["geo_key"], str(item.get("ip") or ""))
         for candidate in candidates:
@@ -2394,8 +2404,8 @@ def validate_settings() -> None:
         raise ValueError("Параметры должны быть положительными: " + ", ".join(bad))
     if WL_LATEST_FILES < 0 or WL_MAX_CONFIGS_PER_ENDPOINT < 0 or GEO_CITY_MIN_AGREE < 0:
         raise ValueError("WL_LATEST_FILES, WL_MAX_CONFIGS_PER_ENDPOINT и GEO_CITY_MIN_AGREE не могут быть отрицательными")
-    if GEO_BASIS not in ("exit", "server", "both"):
-        raise ValueError("GEO_BASIS должен быть одним из: exit, server, both")
+    if GEO_BASIS not in ("exit", "server"):
+        raise ValueError("GEO_BASIS должен быть одним из: exit, server")
     if not (0 <= MAX_SOURCE_BYTES <= MAX_TOTAL_SOURCE_BYTES):
         raise ValueError("MAX_SOURCE_BYTES не может быть больше MAX_TOTAL_SOURCE_BYTES")
     if not (0 <= MAX_US_CA_SHARE < 1):
@@ -2560,11 +2570,7 @@ async def main_async() -> int:
     t_geo = time.monotonic()
 
     for item in working_all:
-        item["proxy"] = format_clean_proxy(
-            item["raw"], item["country"], item.get("city", ""),
-            server_country=str(item.get("server_country") or ""),
-            server_city=str(item.get("server_city") or ""),
-        )
+        item["proxy"] = format_clean_proxy(item["raw"], item["country"], item.get("city", ""))
 
     # Порог скорости — только если замеры вообще получились (иначе отсеялось бы всё)
     verified = [i for i in working_all if i["method"] == "verified"]
