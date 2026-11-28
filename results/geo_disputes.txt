@@ -1,5 +1,6 @@
 # IP -> выбранная страна | голоса источников (cf, ipinfo, countryis — измерены через туннель; ipapi, geojs — по IP)
 102.177.189.101 -> ИСКЛЮЧЁН | ipapi=GB geojs=ZA | vmess
+102.206.49.239 -> ИСКЛЮЧЁН | cf=DE ipinfo=GB countryis=GB ipapi=AD geojs=DE | socks5
 103.139.51.21 -> ИСКЛЮЧЁН | ipapi=SE geojs=LT | vless
 103.139.51.21 -> ИСКЛЮЧЁН | ipapi=SE geojs=LT | vless
 103.139.51.51 -> ИСКЛЮЧЁН | ipapi=SE geojs=LT | vless
@@ -7,6 +8,7 @@
 107.150.93.43 -> ИСКЛЮЧЁН | ipapi=RU geojs=EE | vless
 13.140.89.205 -> ИСКЛЮЧЁН | ipapi=FI geojs=DE | ss
 13.140.92.21 -> ИСКЛЮЧЁН | ipapi=FI geojs=DE | vless
+13.141.36.43 -> ИСКЛЮЧЁН | ipapi=RO geojs=NL | vless
 13.141.37.76 -> ИСКЛЮЧЁН | ipapi=FR geojs=NL | vless
 13.141.37.76 -> ИСКЛЮЧЁН | ipapi=FR geojs=NL | vless
 13.141.37.76 -> ИСКЛЮЧЁН | ipapi=FR geojs=NL | vless
@@ -20,6 +22,7 @@
 131.123.39.114 -> ИСКЛЮЧЁН | ipapi=IT geojs=BG | vless
 132.243.242.115 -> ИСКЛЮЧЁН | ipapi=DE geojs=CY | vless
 132.243.242.115 -> ИСКЛЮЧЁН | ipapi=DE geojs=CY | vless
+132.243.242.216 -> ИСКЛЮЧЁН | ipapi=DE geojs=CY | vless
 132.243.242.246 -> ИСКЛЮЧЁН | ipapi=DE geojs=CY | vless
 132.243.242.40 -> ИСКЛЮЧЁН | ipapi=DE geojs=CY | vless
 132.243.242.97 -> ИСКЛЮЧЁН | ipapi=DE geojs=CY | vless
@@ -73,6 +76,7 @@
 153.56.231.174 -> ИСКЛЮЧЁН | ipapi=TR geojs=DE | vless
 154.206.12.1 -> ИСКЛЮЧЁН | ipapi=US geojs=SC | vless
 155.212.240.147 -> ИСКЛЮЧЁН | ipapi=DE geojs=SC | vless
+162.159.130.234 -> ИСКЛЮЧЁН | ipapi=CA geojs=US | vless
 162.159.130.234 -> ИСКЛЮЧЁН | ipapi=CA geojs=US | vless
 162.159.130.234 -> ИСКЛЮЧЁН | ipapi=CA geojs=US | vless
 162.159.130.234 -> ИСКЛЮЧЁН | ipapi=CA geojs=US | vmess
@@ -131,12 +135,14 @@
 191.217.253.12 -> ИСКЛЮЧЁН | ipapi=PL geojs=US | vless
 193.163.203.253 -> ИСКЛЮЧЁН | ipapi=RU geojs=LV | vless
 193.163.203.253 -> ИСКЛЮЧЁН | ipapi=RU geojs=LV | vless
+195.133.93.227 -> ИСКЛЮЧЁН | ipapi=CY geojs=CZ | vless
 195.74.93.254 -> ИСКЛЮЧЁН | ipapi=DE geojs=RO | vless
 196.196.148.180 -> ИСКЛЮЧЁН | ipapi=NE geojs=SC | vless
 196.196.148.180 -> ИСКЛЮЧЁН | ipapi=NE geojs=SC | vless
 196.196.148.180 -> ИСКЛЮЧЁН | ipapi=NE geojs=SC | vless
 196.196.208.22 -> ИСКЛЮЧЁН | ipapi=FI geojs=US | vless
 196.240.125.11 -> ИСКЛЮЧЁН | ipapi=RU geojs=SC | vless
+196.240.125.12 -> ИСКЛЮЧЁН | ipapi=RU geojs=SC | vless
 196.240.125.13 -> ИСКЛЮЧЁН | ipapi=RU geojs=SC | vless
 196.240.125.13 -> ИСКЛЮЧЁН | ipapi=RU geojs=SC | vless
 196.240.125.244 -> ИСКЛЮЧЁН | ipapi=RU geojs=SC | vless
@@ -166,12 +172,13 @@
 205.237.110.254 -> ИСКЛЮЧЁН | ipapi=DE geojs=RO | vless
 212.192.3.113 -> ИСКЛЮЧЁН | ipapi=NL geojs=AE | vless
 212.192.3.237 -> ИСКЛЮЧЁН | ipapi=NL geojs=AE | vless
-212.192.3.237 -> ИСКЛЮЧЁН | ipapi=NL geojs=AE | vless
+212.192.3.63 -> ИСКЛЮЧЁН | ipapi=NL geojs=AE | vless
 212.192.3.63 -> ИСКЛЮЧЁН | ipapi=NL geojs=AE | vless
 213.130.137.40 -> ИСКЛЮЧЁН | ipapi=FR geojs=NL | vless
 217.19.123.45 -> ИСКЛЮЧЁН | ipapi=NL geojs=RU | vless
 217.19.123.45 -> ИСКЛЮЧЁН | ipapi=NL geojs=RU | vless
 217.19.123.45 -> ИСКЛЮЧЁН | ipapi=NL geojs=RU | vless
+217.217.243.172 -> ИСКЛЮЧЁН | cf=NL countryis=GB ipinfo=GB ipapi=NL geojs=DE | socks5
 217.60.255.226 -> ИСКЛЮЧЁН | ipapi=IR geojs=AE | vless
 23.235.33.98 -> ИСКЛЮЧЁН | ipapi=CA geojs=US | vless
 27.50.48.49 -> ИСКЛЮЧЁН | ipapi=HK geojs=SG | trojan
@@ -179,30 +186,30 @@
 2a12:5940:5246::2 -> ИСКЛЮЧЁН | cf=NL countryis=NL ipinfo=AT ipapi=GB geojs=GB | vless
 2a12:5940:5246::2 -> ИСКЛЮЧЁН | cf=NL countryis=NL ipinfo=AT ipapi=GB geojs=GB | vless
 31.58.191.52 -> ИСКЛЮЧЁН | ipapi=HK geojs=AE | vless
+31.58.191.93 -> ИСКЛЮЧЁН | ipapi=HK geojs=AE | vless
 31.76.252.118 -> ИСКЛЮЧЁН | ipapi=NL geojs=US | vless
+31.76.3.52 -> ИСКЛЮЧЁН | ipapi=SE geojs=US | vless
 31.76.3.52 -> ИСКЛЮЧЁН | ipapi=SE geojs=US | vless
 31.76.87.225 -> ИСКЛЮЧЁН | ipapi=PL geojs=US | vless
 31.76.93.111 -> ИСКЛЮЧЁН | ipapi=DE geojs=US | vless
+31.76.93.112 -> ИСКЛЮЧЁН | ipapi=DE geojs=US | vless
 31.77.227.10 -> ИСКЛЮЧЁН | ipapi=FR geojs=US | vless
+31.77.227.10 -> ИСКЛЮЧЁН | ipapi=FR geojs=US | vless
+31.77.56.68 -> ИСКЛЮЧЁН | ipapi=PL geojs=US | vless
 31.77.56.68 -> ИСКЛЮЧЁН | ipapi=PL geojs=US | vless
 31.77.6.32 -> ИСКЛЮЧЁН | ipapi=EE geojs=US | trojan
 45.128.76.242 -> ИСКЛЮЧЁН | ipapi=DE geojs=SC | trojan
 45.128.76.242 -> ИСКЛЮЧЁН | ipapi=DE geojs=SC | trojan
 45.131.4.115 -> ИСКЛЮЧЁН | ipapi=IR geojs=NL | vless
-45.15.185.210 -> ИСКЛЮЧЁН | ipapi=AU geojs=CY | vless
-45.15.185.210 -> ИСКЛЮЧЁН | ipapi=AU geojs=CY | vless
-45.15.185.210 -> ИСКЛЮЧЁН | ipapi=AU geojs=CY | vless
 45.15.186.165 -> ИСКЛЮЧЁН | ipapi=US geojs=CY | vless
 45.15.186.165 -> ИСКЛЮЧЁН | ipapi=US geojs=CY | vless
 45.15.186.165 -> ИСКЛЮЧЁН | ipapi=US geojs=CY | vless
 45.43.153.33 -> ИСКЛЮЧЁН | ipapi=NL geojs=GB | vless
 45.65.8.84 -> ИСКЛЮЧЁН | ipapi=US geojs=LU | vless
 45.95.96.236 -> ИСКЛЮЧЁН | ipapi=DE geojs=SC | vless
-46.29.255.123 -> ИСКЛЮЧЁН | countryis=SE ipapi=US geojs=SC | vless
 48.102.173.24 -> ИСКЛЮЧЁН | ipapi=US geojs=NL | vless
 48.102.201.35 -> ИСКЛЮЧЁН | ipapi=US geojs=FI | vless
 48.102.201.35 -> ИСКЛЮЧЁН | ipapi=US geojs=FI | vless
-48.102.204.67 -> ИСКЛЮЧЁН | ipapi=US geojs=DE | vless
 48.102.204.67 -> ИСКЛЮЧЁН | ipapi=US geojs=DE | vless
 48.102.204.67 -> ИСКЛЮЧЁН | ipapi=US geojs=DE | vless
 48.103.133.47 -> ИСКЛЮЧЁН | ipapi=US geojs=RU | vless
@@ -240,8 +247,6 @@
 80.66.78.227 -> ИСКЛЮЧЁН | ipapi=SE geojs=RU | vless
 81.94.148.30 -> ИСКЛЮЧЁН | ipapi=NL geojs=RU | vless
 81.94.148.30 -> ИСКЛЮЧЁН | ipapi=NL geojs=RU | vless
-82.38.31.179 -> ИСКЛЮЧЁН | ipapi=NL geojs=GB | ss
-82.38.31.180 -> ИСКЛЮЧЁН | ipapi=NL geojs=GB | ss
 85.120.252.86 -> ИСКЛЮЧЁН | ipapi=MD geojs=RO | vless
 87.120.92.68 -> ИСКЛЮЧЁН | ipapi=DE geojs=BG | vless
 89.117.30.77 -> ИСКЛЮЧЁН | ipapi=US geojs=GB | ss
@@ -250,24 +255,18 @@
 93.152.215.186 -> ИСКЛЮЧЁН | ipapi=KH geojs=NL | vless
 94.183.216.250 -> ИСКЛЮЧЁН | ipapi=IR geojs=AE | vless
 94.241.172.107 -> ИСКЛЮЧЁН | ipapi=NL geojs=GR | vless
-95.182.88.91 -> ИСКЛЮЧЁН | ipapi=FR geojs=CZ | vless
 95.85.230.35 -> ИСКЛЮЧЁН | ipapi=DE geojs=CZ | vless
-103.119.15.175 -> US | cf=US countryis=US ipinfo=US ipapi=BR geojs=US | vless
-103.119.15.175 -> US | cf=US countryis=US ipinfo=US ipapi=BR geojs=US | vless
-130.49.189.158 -> AL | cf=AL countryis=AL ipapi=AL geojs=RU | ss
-130.49.189.158 -> AL | cf=AL countryis=AL ipapi=AL geojs=RU | ss
-130.49.189.158 -> AL | countryis=AL ipapi=AL geojs=RU | ss
+109.248.17.252 -> DE | countryis=DE ipapi=DE geojs=CZ | vless
 130.78.30.147 -> NL | cf=NL ipinfo=NL ipapi=DE geojs=NL | vless
 130.78.30.147 -> NL | cf=NL ipinfo=NL ipapi=DE geojs=NL | vless
 130.78.30.147 -> NL | cf=NL ipinfo=NL ipapi=DE geojs=NL | vless
+132.243.30.210 -> JP | cf=JP countryis=JP ipinfo=US ipapi=JP geojs=JP | vless
 138.124.86.230 -> SE | cf=SE countryis=SE ipinfo=SE ipapi=SE geojs=CH | vless
 138.124.86.230 -> SE | cf=SE countryis=SE ipinfo=SE ipapi=SE geojs=CH | vless
 138.124.86.230 -> SE | cf=SE countryis=SE ipinfo=SE ipapi=SE geojs=CH | vless
-140.238.50.134 -> JP | cf=JP countryis=JP ipinfo=DE ipapi=JP geojs=JP | vless
 147.45.66.200 -> TR | cf=TR countryis=TR ipinfo=TR ipapi=DE geojs=DE | vless
 150.241.87.52 -> PL | cf=PL countryis=PL ipinfo=PL ipapi=SE geojs=US | vless
-150.241.87.52 -> PL | countryis=PL ipinfo=PL ipapi=SE geojs=US | vless
-150.40.118.232 -> DE | cf=DE ipinfo=DE countryis=DE ipapi=SM geojs=DE | socks5
+150.241.87.52 -> PL | cf=PL countryis=PL ipinfo=PL ipapi=SE geojs=US | vless
 151.241.128.146 -> JP | cf=JP countryis=JP ipinfo=JP ipapi=JP geojs=AE | vless
 151.241.128.146 -> JP | cf=JP countryis=JP ipinfo=JP ipapi=JP geojs=AE | vless
 151.241.19.29 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=AE | ss
@@ -283,7 +282,7 @@
 156.67.120.205 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=DE | ss
 156.67.120.205 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=DE | ss
 156.67.120.205 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=DE | ss
-160.16.109.149 -> JP | cf=JP countryis=JP ipinfo=US ipapi=JP geojs=JP | vless
+170.168.32.125 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=US geojs=HK | vless
 170.168.32.125 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=US geojs=HK | vless
 170.168.32.125 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=US geojs=HK | vless
 178.17.52.31 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=IQ | vless
@@ -291,15 +290,14 @@
 178.17.52.31 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=IQ | vless
 179.236.147.217 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | vless
 179.236.147.217 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | vless
-179.253.80.175 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | vless
-179.253.80.175 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | vless
-179.253.80.175 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | vless
-185.216.71.223 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=NL geojs=FI | vless
+179.253.80.175 -> DE | countryis=DE ipinfo=DE ipapi=US geojs=US | vless
+179.253.80.175 -> DE | countryis=DE ipinfo=DE ipapi=US geojs=US | vless
+179.253.80.175 -> DE | countryis=DE ipinfo=DE ipapi=US geojs=US | vless
 185.216.71.223 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=NL geojs=FI | vless
 185.222.30.149 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IN geojs=IN | vless
 185.222.30.149 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IN geojs=IN | vless
-185.231.204.70 -> NL | cf=NL ipinfo=NL ipapi=RU geojs=NL | vless
-185.231.204.70 -> NL | cf=NL ipinfo=NL ipapi=RU geojs=NL | vless
+185.231.204.70 -> NL | ipinfo=NL ipapi=RU geojs=NL | vless
+185.231.204.70 -> NL | ipinfo=NL ipapi=RU geojs=NL | vless
 185.95.231.156 -> US | cf=US countryis=US ipapi=US geojs=IL | vless
 185.95.231.156 -> US | cf=US countryis=US ipapi=US geojs=IL | vless
 185.95.231.156 -> US | cf=US countryis=US ipapi=US geojs=IL | vless
@@ -337,10 +335,17 @@
 193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
 193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
 193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
+193.233.127.62 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=RU | vless
 2.31.211.177 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=FI geojs=DE | vless
-2.31.211.177 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=FI geojs=DE | vless
-2001:41d0:2005:100::d03 -> IT | cf=IT countryis=IT ipapi=IT geojs=FR | ss
-2001:41d0:2005:100::d03 -> IT | cf=IT countryis=IT ipapi=IT geojs=FR | ss
+2.31.211.177 -> DE | countryis=DE ipinfo=DE ipapi=FI geojs=DE | vless
 2001:41d0:721:e900:: -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=FR | ss
 2001:41d0:721:e900:: -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=FR | ss
 2001:41d0:800:3e81:: -> GB | cf=GB countryis=GB ipinfo=GB ipapi=GB geojs=FR | ss
@@ -349,23 +354,22 @@
 2001:41d0:800:3fd7:: -> GB | cf=GB countryis=GB ipinfo=GB ipapi=GB geojs=FR | ss
 2001:41d0:800:3fd7:: -> GB | cf=GB countryis=GB ipinfo=GB ipapi=GB geojs=FR | ss
 2001:41d0:800:3fd7:: -> GB | cf=GB countryis=GB ipinfo=GB ipapi=GB geojs=FR | ss
-209.248.57.105 -> US | cf=US countryis=US ipinfo=US ipapi=HK geojs=US | ss
+2001:41d0:f00:ec00:865e:900e:5369:a6fb -> DE | cf=DE countryis=DE ipinfo=DE ipapi=FR geojs=FR | ss
+2001:41d0:f00:ec00:865e:900e:5369:a6fb -> DE | cf=DE countryis=DE ipinfo=DE ipapi=FR geojs=FR | ss
+2001:41d0:f00:ec00:865e:900e:5369:a6fb -> DE | cf=DE countryis=DE ipinfo=DE ipapi=FR geojs=FR | ss
 213.176.92.148 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=FI geojs=HK | ss
 213.176.92.148 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=FI geojs=HK | ss
-213.21.229.133 -> FI | cf=FI ipinfo=FI ipapi=SE geojs=SE | vless
 216.172.144.199 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=US | ss
 216.172.144.199 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=US | ss
-217.9.244.86 -> HR | cf=HR ipinfo=HR ipapi=MK geojs=MK | socks5
+217.138.202.226 -> BG | cf=BG countryis=BG ipinfo=BG ipapi=BG geojs=TR | vless
+217.9.244.86 -> HR | cf=HR ipinfo=HR countryis=HR ipapi=MK geojs=MK | socks5
 23.230.52.119 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=US geojs=US | ss
 23.230.52.119 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=US geojs=US | ss
 23.230.52.119 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=US geojs=US | ss
 24.233.8.109 -> HK | cf=HK countryis=HK ipinfo=HK ipapi=HK geojs=US | hysteria2
 2602:f864:222:a001:be24:11ff:fee4:b90a -> JP | cf=JP countryis=JP ipinfo=JP ipapi=JP geojs=US | https
-2606:f240:f00:46c4:0:3284:3e0b:1fbb -> DE | cf=DE countryis=DE ipapi=GB geojs=US | ss
+2602:fa4f:100:7f7b:c9eb:2cea:c456:8e6b -> HK | cf=HK countryis=HK ipinfo=HK ipapi=TW geojs=TW | vless
 2a01:ecc0:4c0:86d::2 -> DE | cf=DE countryis=DE ipinfo=US ipapi=DE geojs=GB | vless
-2a02:27ab:8000::1941 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=US | vless
-2a02:27ab:8000::1941 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=US | vless
-2a02:27ab:8000::1941 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=NL geojs=US | vless
 2a09:8340:55d0:452b::1 -> FR | cf=FR countryis=FR ipinfo=CH ipapi=FR geojs=FR | vless
 2a09:8340:55d0:452b::1 -> FR | cf=FR countryis=FR ipinfo=CH ipapi=FR geojs=FR | vless
 2a09:8340:55d0:452b::1 -> FR | cf=FR countryis=FR ipinfo=CH ipapi=FR geojs=FR | vless
@@ -378,31 +382,35 @@
 2a11:840:67:1b:216:3eff:fe7d:8baa -> SG | cf=SG countryis=SG ipapi=SG geojs=CA | vless
 2a11:840:67:1b:216:3eff:fe7d:8baa -> SG | cf=SG countryis=SG ipapi=SG geojs=CA | vless
 2a11:840:67:1b:216:3eff:fe7d:8baa -> SG | cf=SG countryis=SG ipapi=SG geojs=CA | vless
-2a13:7c00:5:15:f816:3eff:fed5:3f8e -> FR | cf=FR countryis=FR ipapi=FR geojs=HK | ss
+2a13:7c00:5:15:f816:3eff:fed5:3f8e -> FR | cf=FR countryis=FR ipapi=FR geojs=HK | vless
+2a13:7c00:5:15:f816:3eff:fed5:3f8e -> FR | cf=FR countryis=FR ipapi=FR geojs=HK | vless
+2a13:7c00:5:15:f816:3eff:fed5:3f8e -> FR | cf=FR countryis=FR ipapi=FR geojs=HK | vless
 2a13:7c00:5:19:f816:3eff:fe4f:9ac4 -> FR | cf=FR ipapi=FR geojs=HK | http
+2a13:7c00:9:14:f816:3eff:fe16:37b0 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=FI geojs=HK | vless
+2a13:7c00:9:14:f816:3eff:fe16:37b0 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=FI geojs=HK | vless
 2a14:7586:8000::133 -> FR | cf=FR ipapi=FR geojs=US | vless
 2a14:7586:8000::133 -> FR | cf=FR ipapi=FR geojs=US | vless
 2a14:7586:8000::133 -> FR | cf=FR ipapi=FR geojs=US | vless
 2a14:7586:8000::133 -> FR | cf=FR ipapi=FR geojs=US | vless
 2a14:7586:8000::65 -> FR | cf=FR countryis=FR ipinfo=FR ipapi=FR geojs=US | vless
 2a14:7586:8000::65 -> FR | cf=FR countryis=FR ipinfo=FR ipapi=FR geojs=US | vless
+2a14:7c0:1002:1d0d:: -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=IL | vless
+2a14:7c0:1002:1d0d:: -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=IL | vless
 31.207.7.181 -> FI | cf=FI ipinfo=FI ipapi=SE geojs=SE | vless
 31.207.7.181 -> SE | ipinfo=FI ipapi=SE geojs=SE | vless
-31.207.7.181 -> SE | ipinfo=FI ipapi=SE geojs=SE | vless
 31.58.214.139 -> GB | cf=GB countryis=DE ipinfo=DE ipapi=GB geojs=GB | socks5
-31.58.214.214 -> GB | cf=GB countryis=DE ipinfo=DE ipapi=GB geojs=GB | socks5
-31.58.214.77 -> GB | cf=GB countryis=NL ipinfo=NL ipapi=GB geojs=GB | socks5
 31.76.240.210 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=FI geojs=US | vless
 31.76.240.210 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=FI geojs=US | vless
 31.77.138.211 -> EE | cf=EE countryis=EE ipinfo=EE ipapi=FI geojs=FI | vless
 31.77.138.211 -> EE | cf=EE countryis=EE ipinfo=EE ipapi=FI geojs=FI | vless
 31.77.138.211 -> EE | cf=EE countryis=EE ipinfo=EE ipapi=FI geojs=FI | vless
+31.77.144.255 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=SE geojs=SE | vless
 31.77.144.255 -> FI | countryis=FI ipinfo=FI ipapi=SE geojs=SE | vless
 31.77.144.255 -> FI | countryis=FI ipinfo=FI ipapi=SE geojs=SE | vless
-31.77.158.172 -> FI | countryis=FI ipinfo=FI ipapi=SE geojs=SE | vless
 45.38.143.210 -> LV | cf=LV countryis=LV ipinfo=LV ipapi=FI geojs=LV | vless
 45.38.143.210 -> LV | cf=LV countryis=LV ipinfo=LV ipapi=FI geojs=LV | vless
 45.38.143.210 -> LV | cf=LV countryis=LV ipinfo=LV ipapi=FI geojs=LV | vless
+46.19.69.200 -> NL | countryis=NL ipinfo=NL ipapi=NL geojs=RU | http
 46.20.105.110 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=GB geojs=GB | hysteria2
 46.20.105.110 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=GB geojs=GB | hysteria2
 46.20.105.110 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=GB geojs=GB | hysteria2
@@ -414,10 +422,10 @@
 46.250.240.80 -> AU | cf=AU countryis=AU ipinfo=AU ipapi=GB geojs=GB | vless
 46.29.255.123 -> SE | cf=SE countryis=SE ipapi=US geojs=SC | vless
 46.29.255.123 -> SE | cf=SE countryis=SE ipapi=US geojs=SC | vless
+46.29.255.123 -> SE | cf=SE countryis=SE ipapi=US geojs=SC | vless
 48.102.130.17 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | hysteria2
 48.102.130.17 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | hysteria2
 48.102.130.17 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | hysteria2
-48.102.132.198 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | vless
 48.102.136.17 -> US | cf=US countryis=US ipinfo=US ipapi=US geojs=PL | vless
 48.102.136.17 -> US | cf=US countryis=US ipinfo=US ipapi=US geojs=PL | vless
 48.102.138.175 -> US | cf=US countryis=US ipinfo=US ipapi=US geojs=FI | vless
@@ -426,6 +434,7 @@
 48.102.174.147 -> PL | cf=PL countryis=PL ipinfo=PL ipapi=US geojs=PL | vless
 48.102.174.147 -> PL | cf=PL countryis=PL ipinfo=PL ipapi=US geojs=PL | vless
 48.102.174.147 -> PL | cf=PL countryis=PL ipinfo=PL ipapi=US geojs=PL | vless
+48.102.202.183 -> NL | cf=NL ipinfo=NL countryis=NL ipapi=US geojs=NL | vless
 48.102.229.114 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | hysteria2
 48.102.229.114 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=US | hysteria2
 48.103.231.2 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=US geojs=DE | vless
@@ -444,18 +453,14 @@
 52.128.238.98 -> US | cf=US countryis=US ipinfo=US ipapi=HK geojs=US | http
 62.197.156.21 -> SG | cf=SG countryis=SG ipinfo=SG ipapi=LK geojs=LK | vless
 62.197.156.21 -> SG | cf=SG countryis=SG ipinfo=SG ipapi=LK geojs=LK | vless
-64.62.219.59 -> US | cf=US countryis=US ipinfo=US ipapi=ID geojs=ID | https
-64.62.219.59 -> US | cf=US countryis=US ipinfo=US ipapi=ID geojs=ID | https
-67.159.46.132 -> ES | cf=ES countryis=ES ipapi=US geojs=US | vless
+65.49.68.68 -> US | cf=US countryis=US ipinfo=UA ipapi=US geojs=US | https
+67.159.46.133 -> ES | cf=ES countryis=ES ipapi=US geojs=US | vless
 78.40.209.80 -> FI | cf=FI ipinfo=FI ipapi=FI geojs=US | vless
 78.40.209.80 -> FI | cf=FI ipinfo=FI ipapi=FI geojs=US | vless
 79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
 79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
 79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
-79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
-79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
-79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
-79.182.55.10 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=NL | vless
+79.182.55.27 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
 79.182.55.27 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
 79.182.55.27 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
 79.182.55.27 -> NL | cf=NL countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
@@ -478,8 +483,8 @@
 79.182.55.27 -> NL | countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
 79.182.55.27 -> NL | countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
 79.182.55.27 -> NL | countryis=NL ipinfo=NL ipapi=IL geojs=IL | vless
-79.182.59.114 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
-79.182.59.114 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
+79.182.59.14 -> DE | cf=DE ipinfo=DE countryis=DE ipapi=IL geojs=DE | vless
+79.182.59.14 -> DE | cf=DE ipinfo=DE countryis=DE ipapi=IL geojs=DE | vless
 79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
 79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
 79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
@@ -488,14 +493,9 @@
 79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
 79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
 79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
-80.90.178.167 -> RU | cf=RU countryis=PL ipinfo=RU ipapi=RU geojs=RU | socks5
+79.182.59.39 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=IL geojs=IL | vless
+83.147.18.3 -> GB | cf=GB countryis=GB ipapi=GB geojs=ES | vless
 83.147.18.3 -> GB | countryis=GB ipapi=GB geojs=ES | vless
 83.243.86.95 -> DE | cf=FR ipapi=DE geojs=DE | vless
-85.155.226.213 -> DE | cf=DE countryis=DE ipinfo=ES ipapi=DE geojs=ES | ss
-85.155.226.213 -> DE | cf=DE countryis=DE ipinfo=ES ipapi=DE geojs=ES | ss
-85.155.226.213 -> DE | cf=DE countryis=DE ipinfo=ES ipapi=DE geojs=ES | ss
-87.120.92.186 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=BG | vless
-87.120.92.186 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=BG | vless
-87.120.92.186 -> DE | cf=DE countryis=DE ipinfo=DE ipapi=DE geojs=BG | vless
-87.120.92.186 -> DE | countryis=DE ipinfo=DE ipapi=DE geojs=BG | vless
-89.167.2.185 -> FI | cf=FI countryis=FI ipinfo=FI ipapi=DE geojs=DE | vless
+85.155.226.213 -> ES | countryis=DE ipinfo=ES ipapi=DE geojs=ES | ss
+85.155.226.213 -> ES | countryis=DE ipinfo=ES ipapi=DE geojs=ES | ss
