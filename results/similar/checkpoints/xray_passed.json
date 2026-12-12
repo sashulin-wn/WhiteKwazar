@@ -1,330 +1,445 @@
 {
   "version": 2,
-  "fingerprint": "2ce5ee8afaf89dc667e0eadeff98c4eae82387dc8abfdfa5159ca825b87e77c9",
-  "created_utc": "2026-12-12T01:43:28.090943+00:00",
+  "fingerprint": "0576b55a8ab9e3c1974ee2db5a78a3aaf43788507d774a124254b0c5cac0ba03",
+  "created_utc": "2026-12-12T03:21:51.370029+00:00",
   "core": "xray",
   "results": {
     "vless://7af8ad56-33ce-4f3d-ad15-ef32a71d67f7@87.121.89.165:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY&security=reality&sid=fa6ca0ce38e58033&sni=hosting.sywl5.club&type=tcp": {
       "exit_ip": "177.3.220.243",
       "exit_cc": "FI",
-      "mbps": 12.66
+      "mbps": 12.497
     },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=chrome&host=%2F%3Ftelegram---planb_net---planb_net---planb_net---planb_net&path=%2F&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.637
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&type=tcp&packetEncoding=xudp&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&encryption=none": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 16.856
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 16.944
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3Ftelegram---planb_net---planb_net---planb_net---planb_net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.17
+    "vless://7af8ad56-33ce-4f3d-ad15-ef32a71d67f7@87.121.89.165:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY&sid=fa6ca0ce38e58033&sni=hosting.sywl5.club": {
+      "exit_ip": "177.3.220.243",
+      "exit_cc": "FI",
+      "mbps": 12.134
     },
     "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=mother-earth.fyi&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
       "exit_ip": "51.255.37.164",
       "exit_cc": "FR",
-      "mbps": 17.388
+      "mbps": 17.054
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=chrome&host=%2F%3Ftelegram---planb_net---planb_net---planb_net---planb_net&path=%2F&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 16.642
     },
     "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=mother-earth.fyi&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
       "exit_ip": "51.255.37.164",
       "exit_cc": "FR",
-      "mbps": 16.374
+      "mbps": 16.552
     },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&sni=cdn.study.golangwikito.cfd&fp=edge&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 9.969
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&type=tcp&packetEncoding=xudp&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&encryption=none": {
       "exit_ip": "51.255.37.164",
       "exit_cc": "FR",
-      "mbps": 17.451
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=safari": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 9.654
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&sni=cdn.study.golangwikito.cfd&fp=chrome&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 9.534
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=safari": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 9.574
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=safari&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.403
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp&fp=edge": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 16.882
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=raw": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 15.476
+      "mbps": 17.036
     },
     "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&sni=mother-earth.fyi&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none": {
       "exit_ip": "51.255.37.164",
       "exit_cc": "FR",
-      "mbps": 15.05
+      "mbps": 17.254
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 16.612
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.732
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=raw": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.287
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp&fp=edge": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.218
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@edge.bookmai.com:443?flow=xtls-rprx-vision&fp=safari&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.332
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&fp=firefox&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&mode=packet-up": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 0.0
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&sni=cdn.study.golangwikito.cfd&fp=edge&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 10.208
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22maxConnections%22%3A+3%7D%2C+%22xPaddingBytes%22%3A+%22100-500%22%2C+%22scMaxBufferedPosts%22%3A+10%2C+%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C+%22scMinPostsIntervalMs%22%3A+%2220-40%22%7D&mode=packet-up&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&security=reality&sid=40a4b9403abe554c&sni=cdn.study.golangwikito.cfd&type=xhttp&fp=safari": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 10.281
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=safari": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 8.876
     },
     "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&fp=firefox&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-500%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22500000-1000000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2220-40%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%2010%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%223%22%0A%20%20%7D%0A%7D": {
       "exit_ip": "164.5.225.39",
       "exit_cc": "FI",
-      "mbps": 9.993
+      "mbps": 9.341
     },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=chrome": {
-      "exit_ip": "83.143.112.149",
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&fp=ios&spx=/&path=/&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D": {
+      "exit_ip": "164.5.225.39",
       "exit_cc": "FI",
-      "mbps": 9.901
+      "mbps": 0.0
     },
     "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&packetEncoding=xudp&sni=stream.study.golangwikito.cfd&fp=firefox&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%223%22%7D%7D": {
       "exit_ip": "83.143.112.149",
       "exit_cc": "FI",
-      "mbps": 9.391
+      "mbps": 10.909
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=chrome": {
+      "exit_ip": "83.143.112.149",
+      "exit_cc": "FI",
+      "mbps": 9.664
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&fp=ios&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-500%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22500000-1000000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2220-40%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%2010%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%223%22%0A%20%20%7D%0A%7D": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 9.603
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A++%22xPaddingBytes%22%3A+%22100-500%22%2C%0A++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C%0A++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C%0A++%22scMaxBufferedPosts%22%3A+10%2C%0A++%22xmux%22%3A+%7B%0A++++%22maxConnections%22%3A+%223%22%0A++%7D%0A%7D&fp=edge": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 9.136
     },
     "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?type=xhttp&security=reality&sni=stream.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&path=%2F&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&fp=safari": {
       "exit_ip": "83.143.112.149",
       "exit_cc": "FI",
-      "mbps": 9.219
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&fp=ios&spx=/&path=/&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "",
-      "mbps": 7.971
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&fp=ios&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-500%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22500000-1000000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2220-40%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%2010%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%223%22%0A%20%20%7D%0A%7D": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "",
-      "mbps": 9.767
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443/?type=xhttp&encryption=none&flow=&path=%2F&mode=packet-up&extra=%7B%0A++%22xPaddingBytes%22%3A+%22100-500%22%2C%0A++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C%0A++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C%0A++%22scMaxBufferedPosts%22%3A+10%2C%0A++%22xmux%22%3A+%7B%0A++++%22maxConnections%22%3A+%223%22%0A++%7D%0A%7D&sni=cdn.study.golangwikito.cfd&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=&fp=chrome": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 9.546
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443/?type=xhttp&encryption=none&flow=&path=%2F&mode=packet-up&extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-500%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22500000-1000000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2220-40%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%2010%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%223%22%0A%20%20%7D%0A%7D&sni=cdn.study.golangwikito.cfd&fp=firefox&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 10.135
+      "mbps": 9.339
     },
     "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A++%22xPaddingBytes%22%3A+%22100-500%22%2C%0A++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C%0A++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C%0A++%22scMaxBufferedPosts%22%3A+10%2C%0A++%22xmux%22%3A+%7B%0A++++%22maxConnections%22%3A+%223%22%0A++%7D%0A%7D&fp=safari": {
       "exit_ip": "164.5.225.39",
-      "exit_cc": "",
-      "mbps": 0.0
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&fp=safari&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd": {
-      "exit_ip": "164.5.225.39",
-      "exit_cc": "FI",
-      "mbps": 8.818
-    },
-    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443/?type=xhttp&encryption=none&flow=&path=%2F&mode=packet-up&extra=%7B%0A++%22xPaddingBytes%22%3A+%22100-500%22%2C%0A++%22scMaxEachPostBytes%22%3A+%22500000-1000000%22%2C%0A++%22scMinPostsIntervalMs%22%3A+%2220-40%22%2C%0A++%22scMaxBufferedPosts%22%3A+10%2C%0A++%22xmux%22%3A+%7B%0A++++%22maxConnections%22%3A+%223%22%0A++%7D%0A%7D&sni=cdn.study.golangwikito.cfd&security=reality&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=&fp=qq": {
-      "exit_ip": "164.5.225.39",
       "exit_cc": "FI",
       "mbps": 0.0
     },
-    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?type=tcp&security=reality&sni=fuji.etherhub.cc&fp=chrome&flow=xtls-rprx-vision&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45": {
-      "exit_ip": "2a11:6c7:f49:4f::2",
-      "exit_cc": "JP",
-      "mbps": 5.527
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?security=reality&type=xhttp&path=%2F&packetEncoding=xudp&sni=cdn.study.golangwikito.cfd&fp=chrome&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%223%22%7D%7D&encryption=none": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 11.179
     },
     "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=fuji.etherhub.cc&fp=chrome&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&type=tcp&headerType=none": {
       "exit_ip": "2a11:6c7:f49:4f::2",
       "exit_cc": "JP",
-      "mbps": 5.423
+      "mbps": 6.624
+    },
+    "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&fp=safari&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd": {
+      "exit_ip": "164.5.225.39",
+      "exit_cc": "FI",
+      "mbps": 0.0
     },
     "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&path=/&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&security=reality&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc&type=tcp": {
       "exit_ip": "2a11:6c7:f49:4f::2",
       "exit_cc": "JP",
-      "mbps": 5.588
+      "mbps": 6.039
     },
-    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?security=reality&type=tcp&packetEncoding=xudp&sni=fuji.etherhub.cc&fp=firefox&flow=xtls-rprx-vision&sid=bd6f67b6b2152b45&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg": {
+    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?type=tcp&security=reality&sni=fuji.etherhub.cc&fp=chrome&flow=xtls-rprx-vision&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45": {
       "exit_ip": "2a11:6c7:f49:4f::2",
       "exit_cc": "JP",
-      "mbps": 5.008
+      "mbps": 5.907
     },
-    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&security=reality&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc&type=tcp": {
+    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc": {
       "exit_ip": "2a11:6c7:f49:4f::2",
       "exit_cc": "JP",
-      "mbps": 5.005
+      "mbps": 6.567
     },
     "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@31.76.91.98:443?flow=xtls-rprx-vision&fp=safari&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&security=reality&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc&type=tcp": {
       "exit_ip": "2a11:6c7:f49:4f::2",
       "exit_cc": "JP",
-      "mbps": 4.215
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@51.255.37.164:443?security=reality&flow=xtls-rprx-vision&sni=mother-earth.fyi&type=tcp&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.402
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@51.255.37.164:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.394
-    },
-    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=user.betust.net&fp=chrome&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb": {
-      "exit_ip": "50.7.169.213",
-      "exit_cc": "NL",
-      "mbps": 17.255
+      "mbps": 6.593
     },
     "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&type=tcp": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 17.492
+      "mbps": 17.725
     },
-    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sni=user.betust.net&sid=c1064ddb": {
+    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=user.betust.net&fp=chrome&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 17.165
+      "mbps": 18.185
     },
-    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&spx=%2F&type=tcp": {
+    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&spx=/&type=tcp": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 16.826
+      "mbps": 18.154
+    },
+    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb&sni=user.betust.net": {
+      "exit_ip": "50.7.169.213",
+      "exit_cc": "NL",
+      "mbps": 18.092
+    },
+    "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=user.betust.net&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb&type=tcp&headerType=none": {
+      "exit_ip": "50.7.169.213",
+      "exit_cc": "NL",
+      "mbps": 17.667
     },
     "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&type=tcp": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 16.922
+      "mbps": 18.047
     },
     "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?security=reality&flow=xtls-rprx-vision&sni=user.betust.net&type=tcp&fp=edge&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 17.242
+      "mbps": 17.926
     },
     "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&flow=xtls-rprx-vision&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&type=tcp&fp=edge": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 16.971
+      "mbps": 18.165
     },
     "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?flow=xtls-rprx-vision&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&spx=%2F&type=raw&fp=ios": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 17.325
+      "mbps": 18.357
     },
     "vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&security=reality&type=tcp&sni=user.betust.net&fp=ios&flow=xtls-rprx-vision&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb": {
       "exit_ip": "50.7.169.213",
       "exit_cc": "NL",
-      "mbps": 16.206
-    },
-    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@fuji.etherhub.cc:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc": {
-      "exit_ip": "2a11:6c7:f49:4f::2",
-      "exit_cc": "JP",
-      "mbps": 5.238
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?type=xhttp&security=reality&fp=chrome&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&path=/0616f2d729aa&mode=auto": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 4.845
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af&fp=chrome&type=tcp&flow=xtls-rprx-vision": {
-      "exit_ip": "83.243.86.95",
-      "exit_cc": "FR",
-      "mbps": 13.153
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
-      "exit_ip": "83.243.86.95",
-      "exit_cc": "FR",
-      "mbps": 16.009
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "2a14:7586:8000::133",
-      "exit_cc": "FR",
-      "mbps": 17.577
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 15.935
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 16.298
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&flow=xtls-rprx-vision&sni=durov.sky-vault.top&type=tcp&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "2a14:7586:8000::133",
-      "exit_cc": "FR",
-      "mbps": 17.116
+      "mbps": 17.936
     },
     "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none": {
       "exit_ip": "2a14:7586:8000::133",
       "exit_cc": "FR",
-      "mbps": 15.739
+      "mbps": 17.032
     },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&path=/&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 14.158
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
       "exit_ip": "2a14:7586:8000::133",
       "exit_cc": "FR",
-      "mbps": 16.202
+      "mbps": 16.99
     },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none": {
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none": {
       "exit_ip": "83.243.86.95",
       "exit_cc": "FR",
-      "mbps": 15.337
+      "mbps": 13.859
     },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&encryption=none&type=tcp": {
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&path=/&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
       "exit_ip": "2a14:7586:8000::133",
       "exit_cc": "FR",
-      "mbps": 15.333
+      "mbps": 17.123
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "188.68.224.56",
+      "exit_cc": "PL",
+      "mbps": 14.373
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 11.98
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@51.255.37.164:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 5.573
+    },
+    "vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@fuji.etherhub.cc:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc": {
+      "exit_ip": "2a11:6c7:f49:4f::2",
+      "exit_cc": "JP",
+      "mbps": 3.155
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 16.333
     },
     "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?type=tcp&security=reality&sni=durov.sky-vault.top&fp=firefox&flow=xtls-rprx-vision&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af": {
       "exit_ip": "188.68.224.56",
       "exit_cc": "PL",
-      "mbps": 17.046
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 16.17
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "2a14:7586:8000::133",
-      "exit_cc": "FR",
-      "mbps": 16.316
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 15.13
+      "mbps": 17.735
     },
     "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "2a14:7586:8000::133",
+      "exit_cc": "FR",
+      "mbps": 17.88
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&flow=xtls-rprx-vision&sni=durov.sky-vault.top&type=tcp&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af": {
       "exit_ip": "188.68.224.56",
       "exit_cc": "PL",
-      "mbps": 15.937
+      "mbps": 12.121
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=/0616f2d729aa&mode=auto&packetEncoding=xudp&encryption=none": {
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 17.846
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@51.255.37.164:443?security=reality&flow=xtls-rprx-vision&sni=mother-earth.fyi&type=tcp&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 8.066
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 18.069
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none": {
+      "exit_ip": "2a14:7586:8000::133",
+      "exit_cc": "FR",
+      "mbps": 13.082
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&encryption=none&type=tcp": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 15.725
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 16.652
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none": {
+      "exit_ip": "188.68.224.56",
+      "exit_cc": "PL",
+      "mbps": 16.071
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?encryption=none&flow=xtls-rprx-vision&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
+      "exit_ip": "2a14:7586:8000::133",
+      "exit_cc": "FR",
+      "mbps": 16.778
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 16.577
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
+      "exit_ip": "188.68.224.56",
+      "exit_cc": "PL",
+      "mbps": 16.4
+    },
+    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
+      "exit_ip": "83.243.86.95",
+      "exit_cc": "FR",
+      "mbps": 6.051
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?flow=xtls-rprx-vision&fp=chrome&host=%2F%3Ftelegram--------%40migmigvpnshop----&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.311
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 16.538
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?flow=xtls-rprx-vision&fp=chrome&host=--v2raynplus--v2raynplus--v2raynplus--v2raynplus--&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.301
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.35
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.278
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---------@app_bedal---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.42
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---------@MigMigVPNSHOP---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 16.462
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&type=tcp&packetEncoding=xudp&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&encryption=none": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 15.02
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 14.631
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM--------@MigMigVPNSHOP----&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 12.414
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=mother-earth.fyi&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.878
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?security=reality&flow=xtls-rprx-vision&sni=mother-earth.fyi&type=tcp&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.027
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---------ICV2RAY---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.768
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sni=mother-earth.fyi&sid=&fp=chrome&type=tcp&flow=xtls-rprx-vision": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.08
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.599
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.149
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sni=mother-earth.fyi": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 17.293
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 15.325
+    },
+    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&flow=xtls-rprx-vision&sni=mother-earth.fyi&type=tcp&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
+      "exit_ip": "51.255.37.164",
+      "exit_cc": "FR",
+      "mbps": 15.986
+    },
+    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=tradingview.com&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&spx=%2F": {
+      "exit_ip": "64.188.67.160",
+      "exit_cc": "DE",
+      "mbps": 15.003
+    },
+    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&sni=tradingview.com": {
+      "exit_ip": "64.188.67.160",
+      "exit_cc": "DE",
+      "mbps": 15.262
+    },
+    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@64.188.67.160:8443?flow=xtls-rprx-vision&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp": {
+      "exit_ip": "64.188.67.160",
+      "exit_cc": "DE",
+      "mbps": 13.971
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?type=xhttp&security=reality&fp=chrome&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&path=/0616f2d729aa&mode=auto": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af&fp=chrome&type=tcp&flow=xtls-rprx-vision": {
-      "exit_ip": "83.243.86.95",
-      "exit_cc": "FR",
-      "mbps": 6.086
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?encryption=none&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&spx=%2F&type=xhttp&fp=edge": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=/0616f2d729aa&mode=auto&packetEncoding=xudp&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -334,273 +449,113 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@64.188.67.160:8443?flow=xtls-rprx-vision&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?encryption=none&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&spx=%2F&type=xhttp&fp=edge": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp": {
       "exit_ip": "64.188.67.160",
       "exit_cc": "DE",
-      "mbps": 14.354
+      "mbps": 3.704
     },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=mother-earth.fyi&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.206
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.527
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&type=tcp&packetEncoding=xudp&sni=mother-earth.fyi&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&encryption=none": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.468
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.125
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?flow=xtls-rprx-vision&fp=chrome&host=%2F%3Ftelegram--------%40migmigvpnshop----&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.166
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---------@app_bedal---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.617
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.346
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?flow=xtls-rprx-vision&fp=chrome&host=--v2raynplus--v2raynplus--v2raynplus--v2raynplus--&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.437
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?security=reality&flow=xtls-rprx-vision&sni=mother-earth.fyi&type=tcp&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.535
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=/?TELEGRAM---------ICV2RAY---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.109
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?encryption=none&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&spx=%2F&type=xhttp&fp=random": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?encryption=none&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&spx=%2F&type=xhttp&fp=safari": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sni=mother-earth.fyi&sid=&fp=chrome&type=tcp&flow=xtls-rprx-vision": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.366
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM--------@MigMigVPNSHOP----&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.019
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 15.844
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&spx=%2F&type=xhttp": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM---------%40MigMigVPNSHOP---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 16.317
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.517
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 16.74
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@163.245.42.56:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sni=mother-earth.fyi": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.247
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 17.269
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 14.869
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
-      "exit_ip": "83.243.86.95",
-      "exit_cc": "FR",
-      "mbps": 14.189
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.215:8443?encryption=none&flow=xtls-rprx-vision&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 16.386
-    },
-    "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af": {
-      "exit_ip": "188.68.224.56",
-      "exit_cc": "PL",
-      "mbps": 16.546
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?&security=tls&fp=chrome&sni=matrix.phonicsindia.mobi&type=ws&headerType=none&host=matrix.phonicsindia.mobi&path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 3.465
     },
     "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp": {
       "exit_ip": "64.188.67.160",
       "exit_cc": "DE",
-      "mbps": 15.886
-    },
-    "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&flow=xtls-rprx-vision&sni=mother-earth.fyi&type=tcp&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc": {
-      "exit_ip": "51.255.37.164",
-      "exit_cc": "FR",
-      "mbps": 13.228
-    },
-    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=tradingview.com&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&spx=%2F": {
-      "exit_ip": "64.188.67.160",
-      "exit_cc": "DE",
       "mbps": 0.0
     },
-    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp": {
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?fp=firefox&host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 3.507
+    },
+    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?security=reality&type=tcp&packetEncoding=xudp&sni=tradingview.com&fp=firefox&flow=xtls-rprx-vision&sid=8f3c6e2a1b5d4f09&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&encryption=none": {
       "exit_ip": "64.188.67.160",
-      "exit_cc": "DE",
-      "mbps": 0.0
+      "exit_cc": "",
+      "mbps": 15.734
     },
     "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@64.188.67.160:8443?flow=xtls-rprx-vision&fp=firefox&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp": {
       "exit_ip": "64.188.67.160",
-      "exit_cc": "DE",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@fc82dfx.nl8.h1clayd.click:443?encryption=none&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&spx=%2F&type=xhttp&fp=random": {
-      "exit_ip": "150.251.143.15",
       "exit_cc": "",
-      "mbps": 0.0
+      "mbps": 14.552
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=none&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 2.83
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&packetEncoding=xudp&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 2.309
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?path=/&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 2.781
     },
     "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?&security=tls&fp=chrome&sni=matrix.phonicsindia.mobi&type=ws&headerType=none&host=matrix.phonicsindia.mobi&path=%2F": {
       "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
       "exit_cc": "SG",
       "mbps": 0.0
     },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?fp=firefox&host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=qq": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&spx=%2F&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=edge": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 2.314
-    },
     "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?type=ws&security=tls&sni=matrix.phonicsindia.mobi&host=matrix.phonicsindia.mobi&fp=safari": {
       "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
       "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?security=reality&type=tcp&packetEncoding=xudp&sni=tradingview.com&fp=firefox&flow=xtls-rprx-vision&sid=8f3c6e2a1b5d4f09&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&encryption=none": {
-      "exit_ip": "64.188.67.160",
-      "exit_cc": "DE",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=android": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?fp=android&host=matrix.phonicsindia.mobi&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&spx=%2F&type=grpc&fp=ios": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
+      "mbps": 5.134
     },
     "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
       "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
       "exit_cc": "SG",
-      "mbps": 0.0
+      "mbps": 5.25
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&fp=random&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=android": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 5.149
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&spx=%2F&type=grpc&fp=safari": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=qq": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 4.337
+    },
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?fp=android&host=matrix.phonicsindia.mobi&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 5.217
     },
     "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws&fp=firefox": {
-      "exit_ip": "104.28.159.212",
+      "exit_ip": "104.28.162.203",
       "exit_cc": "DE",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&packetEncoding=xudp&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:443?encryption=none&type=xhttp&security=reality&path=/v2/notes/85cf046cfe9c&host=217.60.27.246&mode=auto&sni=tgde.blog-forme.ru&fp=qq&pbk=2VsrxDroL0paeyBtGkQ5zfhMOXqwti5kDZPkvh1xJgs&sid=8424ce89ccd55f65": {
-      "exit_ip": "217.60.27.246",
-      "exit_cc": "DE",
-      "mbps": 0.0
-    },
-    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=unsafe": {
-      "exit_ip": "104.28.159.212",
-      "exit_cc": "DE",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:443?security=reality&sni=tgde.blog-forme.ru&type=xhttp&host=217.60.27.246&path=%2Fv2%2Fnotes%2F85cf046cfe9c&fp=qq&pbk=2VsrxDroL0paeyBtGkQ5zfhMOXqwti5kDZPkvh1xJgs&sid=8424ce89ccd55f65": {
-      "exit_ip": "217.60.27.246",
-      "exit_cc": "DE",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:443?encryption=none&type=xhttp&security=reality&path=%2Fv2%2Fnotes%2F85cf046cfe9c&host=217.60.27.246&sni=tgde.blog-forme.ru&fp=qq&pbk=2VsrxDroL0paeyBtGkQ5zfhMOXqwti5kDZPkvh1xJgs&sid=8424ce89ccd55f65": {
-      "exit_ip": "217.60.27.246",
+    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws&fp=edge": {
+      "exit_ip": "104.28.167.174",
       "exit_cc": "DE",
       "mbps": 0.0
     },
     "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579eefp%3Dunsafe&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws": {
-      "exit_ip": "104.28.155.163",
+      "exit_ip": "104.28.155.20",
+      "exit_cc": "DE",
+      "mbps": 0.0
+    },
+    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=unsafe": {
+      "exit_ip": "104.28.162.60",
       "exit_cc": "DE",
       "mbps": 0.0
     },
@@ -609,18 +564,48 @@
       "exit_cc": "DE",
       "mbps": 0.0
     },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:24448?encryption=none&type=xhttp&security=reality&path=/v2/sync/6e9367&host=217.60.27.246&mode=auto&sni=maps.blog-forme.ru&fp=edge&pbk=mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY&sid=3258252d44113e23": {
-      "exit_ip": "178.17.52.31",
-      "exit_cc": "DE",
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&packetEncoding=xudp&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:24448?encryption=none&type=xhttp&security=reality&path=%2Fv2%2Fsync%2F6e9367&host=217.60.27.246&sni=maps.blog-forme.ru&fp=edge&pbk=mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY&sid=3258252d44113e23": {
-      "exit_ip": "178.17.52.31",
-      "exit_cc": "DE",
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=none&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&spx=%2F&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=edge": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&mode=gun&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc&fp=edge": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&spx=%2F&type=grpc&fp=ios": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?type=grpc&security=reality&fp=random&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&fp=random&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
       "mbps": 0.0
     },
     "vless://bb2a729c-6185-4170-8769-6f5b9f64d5b8@104.18.79.242:443?alpn=http/1.1&fp=chrome&host=cloud-sync-3d1512-gw.maziarkish.workers.dev&path=/11290579a72cdb4e&security=tls&sni=cloud-sync-3d1512-gw.maziarkish.workers.dev&type=ws": {
-      "exit_ip": "193.168.201.18",
+      "exit_ip": "5.180.82.38",
       "exit_cc": "DE",
       "mbps": 0.0
     },
@@ -630,6 +615,16 @@
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.74:443?security=reality&type=tcp&packetEncoding=xudp&sni=f0d7aft.nl13.h1clayd.click&fp=firefox&sid=8956c57cb4c4f8d2&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&spx=%2F&type=grpc&fp=safari": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&sni=717252g.nl8.h1clayd.click&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da&packetEncoding=xudp&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -654,8 +649,8 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?path=%2Fd20896a4ce30&security=reality&encryption=none&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&host=e60833x.nl7.h1clayd.click&fp=firefox&type=xhttp&sni=e60833x.nl7.h1clayd.click&sid=2d2598d60447a967": {
-      "exit_ip": "147.45.50.220",
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
+      "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
@@ -664,13 +659,38 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?security=reality&type=xhttp&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&packetEncoding=none&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?type=xhttp&security=reality&path=/0616f2d729aa&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?encryption=none&fp=&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
       "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=ios&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&mode=auto&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&fp=&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
+      "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
@@ -684,17 +704,32 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.220:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&host=e60833x.nl7.h1clayd.click&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=chrome&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
+      "exit_ip": "147.45.50.220",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?path=%2Fd20896a4ce30&security=reality&encryption=none&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&host=e60833x.nl7.h1clayd.click&fp=firefox&type=xhttp&sni=e60833x.nl7.h1clayd.click&sid=2d2598d60447a967": {
+      "exit_ip": "147.45.50.220",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.220:443?path=%2Fd20896a4ce30&security=reality&encryption=none&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&host=e60833x.nl7.h1clayd.click&fp=firefox&type=xhttp&sni=e60833x.nl7.h1clayd.click&sid=2d2598d60447a967": {
+      "exit_ip": "147.45.50.220",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@e60833x.nl7.h1clayd.click:443?type=xhttp&security=reality&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&sid=2d2598d60447a967&sni=e60833x.nl7.h1clayd.click&path=%2Fd20896a4ce30&mode=auto&fp=edge": {
-      "exit_ip": "147.45.50.220",
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.190:443?encryption=none&type=xhttp&security=reality&path=%2F0616f2d729aa&host=79.182.70.190&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d": {
+      "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@e60833x.nl7.h1clayd.click:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=qq&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&mode=auto&encryption=none": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@e60833x.nl7.h1clayd.click:443?type=xhttp&security=reality&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&sid=2d2598d60447a967&sni=e60833x.nl7.h1clayd.click&path=%2Fd20896a4ce30&mode=auto&fp=edge": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -704,53 +739,8 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.220:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&host=e60833x.nl7.h1clayd.click&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=chrome&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@e60833x.nl7.h1clayd.click:443?type=xhttp&security=reality&fp=safari&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&sid=2d2598d60447a967&sni=e60833x.nl7.h1clayd.click&path=/d20896a4ce30&mode=auto": {
       "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?type=xhttp&security=reality&path=/0616f2d729aa&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?security=reality&type=xhttp&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&packetEncoding=none&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.220:443?path=%2Fd20896a4ce30&security=reality&encryption=none&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&host=e60833x.nl7.h1clayd.click&fp=firefox&type=xhttp&sni=e60833x.nl7.h1clayd.click&sid=2d2598d60447a967": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=ios&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&fp=&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&mode=auto&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.190:443?encryption=none&type=xhttp&security=reality&path=%2F0616f2d729aa&host=79.182.70.190&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d": {
-      "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
@@ -759,37 +749,47 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
-      "exit_ip": "150.251.143.15",
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@e60833x.nl7.h1clayd.click:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=qq&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&mode=auto&encryption=none": {
+      "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&fp=firefox&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?fp=android&host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=edge&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?&security=tls&fp=chrome&sni=matrix.phonicsindia.mobi&type=ws&headerType=none&host=matrix.phonicsindia.mobi&path=%2F": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 0.0
+    },
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 0.0
+    },
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=firefox": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&host=fc82dfx.nl8.h1clayd.click&path=%2F0616f2d729aa&mode=auto": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&host=fc82dfx.nl8.h1clayd.click&path=%2F0616f2d729aa&mode=auto": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -804,37 +804,17 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=firefox": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.74:443?encryption=none&fp=firefox&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&security=reality&serviceName=7d5abcd7d8a1&sid=6d289ff0f47c0aac&sni=961ec0g.nl13.h1clayd.click&type=grpc": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?fp=android&host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&type=tcp&packetEncoding=xudp&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&security=reality&sid=2ca59bdc5121f921&sni=76574ct.nl8.h1clayd.click&type=tcp&fp=edge": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -845,11 +825,6 @@
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&security=reality&sid=2ca59bdc5121f921&sni=76574ct.nl8.h1clayd.click&type=tcp&fp=random": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encryption=none&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&security=reality&sid=2ca59bdc5121f921&sni=76574ct.nl8.h1clayd.click&type=tcp&fp=edge": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -869,22 +844,12 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?type=tcp&security=reality&fp=firefox&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&sid=8956c57cb4c4f8d2&sni=f0d7aft.nl13.h1clayd.click": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@193.148.253.75:443?encryption=none&security=reality&type=tcp&sni=f0d7aft.nl13.h1clayd.click&fp=firefox&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&sid=8956c57cb4c4f8d2": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&sni=717252g.nl8.h1clayd.click&type=grpc&fp=chrome&serviceName=204adda7e3da&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc&fp=edge": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -899,16 +864,6 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@77.221.157.45:443?encryption=none&fp=firefox&path=/d610f026b146&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&security=reality&sid=f72d4a2c7cbbacb1&sni=80cb66x.nl13.h1clayd.click&type=xhttp": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@77.221.157.45:443?encryption=none&fp=firefox&host=80cb66x.nl13.h1clayd.click&path=/d610f026b146&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&security=reality&sid=f72d4a2c7cbbacb1&sni=80cb66x.nl13.h1clayd.click&type=xhttp": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?path=/d20896a4ce30&security=reality&encryption=none&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&fp=chrome&type=xhttp&sni=e60833x.nl7.h1clayd.click&sid=2d2598d60447a967": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
@@ -919,17 +874,27 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.104:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&host=e60833x.nl7.h1clayd.click&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=chrome&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&mode=auto&encryption=none": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@194.238.79.86:443?type=xhttp&security=reality&fp=firefox&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&sid=2d2598d60447a967&sni=e60833x.nl7.h1clayd.click&path=/d20896a4ce30": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@77.221.157.45:443?encryption=none&fp=firefox&path=/d610f026b146&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&security=reality&sid=f72d4a2c7cbbacb1&sni=80cb66x.nl13.h1clayd.click&type=xhttp": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@77.221.157.45:443?encryption=none&fp=firefox&host=80cb66x.nl13.h1clayd.click&path=/d610f026b146&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&security=reality&sid=f72d4a2c7cbbacb1&sni=80cb66x.nl13.h1clayd.click&type=xhttp": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
+      "exit_ip": "147.45.50.220",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.254:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&host=e60833x.nl7.h1clayd.click&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -939,17 +904,7 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@84.75.64.190:443?security=reality&sni=717252g.nl8.h1clayd.click&type=grpc&serviceName=204adda7e3da&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@84.75.64.190:443?fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.254:443?security=reality&type=xhttp&path=%2Fd20896a4ce30&host=e60833x.nl7.h1clayd.click&packetEncoding=xudp&sni=e60833x.nl7.h1clayd.click&fp=firefox&sid=2d2598d60447a967&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&encryption=none": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@194.238.79.86:443?type=xhttp&security=reality&fp=firefox&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&sid=2d2598d60447a967&sni=e60833x.nl7.h1clayd.click&path=/d20896a4ce30": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -959,7 +914,7 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.2:443?path=/0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&fp=chrome&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?security=reality&type=xhttp&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -969,27 +924,22 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?security=reality&type=xhttp&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=chrome&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&mode=auto&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?encryption=none&type=xhttp&security=reality&sni=fc82dfx.nl8.h1clayd.click&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&fp=chrome&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&mode=auto": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.2:443?path=/0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&fp=chrome&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?encryption=none&fp=firefox&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.181:443?encryption=none&fp=firefox&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&type=xhttp&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -1004,12 +954,12 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?encryption=none&fp=firefox&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&type=xhttp&path=%2F0616f2d729aa&host=fc82dfx.nl8.h1clayd.click&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=/0616f2d729aa&mode=auto&packetEncoding=xudp&encryption=none": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -1019,12 +969,42 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=/0616f2d729aa&mode=auto&packetEncoding=xudp&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.143.239.6:443?security=reality&type=xhttp&path=%2F0616f2d729aa&packetEncoding=xudp&sni=fc82dfx.nl8.h1clayd.click&fp=firefox&sid=7b2b1a14a6e0630d&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?host=fc82dfx.nl8.h1clayd.click&mode=auto&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&fp=firefox&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=auto&path=%2F0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?type=xhttp&security=reality&path=/0616f2d729aa&sni=fc82dfx.nl8.h1clayd.click&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?encryption=none&fp=&host=fc82dfx.nl8.h1clayd.click&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -1039,24 +1019,19 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=auto&path=%2F0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=edge&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?encryption=none&fp=&host=fc82dfx.nl8.h1clayd.click&mode=auto&path=%2F0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?type=xhttp&security=reality&path=/0616f2d729aa&sni=fc82dfx.nl8.h1clayd.click&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?encryption=none&security=tls&type=ws&host=matrix.phonicsindia.mobi&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
       "mbps": 0.0
     },
     "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?alpn=http%2F1.1&fp=chrome&host=matrix.phonicsindia.mobi&security=tls&sni=matrix.phonicsindia.mobi&type=ws": {
@@ -1069,17 +1044,12 @@
       "exit_cc": "SG",
       "mbps": 0.0
     },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?security=tls&type=ws&host=matrix.phonicsindia.mobi&path=%2F&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
-    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?security=tls&type=ws&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
-      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
-      "exit_cc": "SG",
-      "mbps": 0.0
-    },
     "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?encryption=none&security=tls&type=ws&host=matrix.phonicsindia.mobi&path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 0.0
+    },
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?security=tls&type=ws&host=matrix.phonicsindia.mobi&path=%2F&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
       "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
       "exit_cc": "SG",
       "mbps": 0.0
@@ -1089,122 +1059,32 @@
       "exit_cc": "SG",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?encryption=none&security=tls&type=ws&host=matrix.phonicsindia.mobi&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 0.0
+    },
+    "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@188.114.98.0:443?security=tls&type=ws&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D": {
+      "exit_ip": "2402:a7c0:3003:104:1c00:30ff:fe00:12b",
+      "exit_cc": "SG",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&sni=717252g.nl8.h1clayd.click&type=grpc&fp=chrome&serviceName=204adda7e3da&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome&type=grpc&serviceName=204adda7e3da&mode=gun": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome&type=grpc&serviceName=204adda7e3da&mode=gun": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc&fp=edge": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?encryption=none&security=reality&type=grpc&serviceName=204adda7e3da&mode=gun&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.143.239.6:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.2:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.181:443?encryption=none&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?encryption=none&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443/?type=grpc&encryption=none&flow=&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&fp=firefox&security=reality&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.143.239.6:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da&encryption=none": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc&fp=ios": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?security=reality&sni=717252g.nl8.h1clayd.click&type=grpc&serviceName=204adda7e3da&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.111:443?type=tcp&security=reality&fp=chrome&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&sni=76574ct.nl8.h1clayd.click": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -1229,7 +1109,32 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
+    "vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@84.75.64.182:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl14.hopnode.icu&sid=c71118d9399fb8c2": {
+      "exit_ip": "79.182.39.40",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@84.75.64.182:443?encryption=none&fp=&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&security=reality&sid=c71118d9399fb8c2&sni=15d7fft.nl14.hopnode.icu&type=tcp": {
+      "exit_ip": "79.182.39.40",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@84.75.64.190:443?security=reality&sni=717252g.nl8.h1clayd.click&type=grpc&serviceName=204adda7e3da&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@84.75.64.190:443?fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?security=reality&sni=961ec0g.nl13.h1clayd.click&type=grpc&serviceName=7d5abcd7d8a1&fp=chrome&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&sid=6d289ff0f47c0aac": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?mode=gun&security=reality&encryption=none&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&fp=chrome&type=grpc&serviceName=7d5abcd7d8a1&sni=961ec0g.nl13.h1clayd.click&sid=6d289ff0f47c0aac": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -1244,19 +1149,14 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@84.75.64.182:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl14.hopnode.icu&sid=c71118d9399fb8c2": {
-      "exit_ip": "79.182.39.40",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@84.75.64.182:443?encryption=none&fp=&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&security=reality&sid=c71118d9399fb8c2&sni=15d7fft.nl14.hopnode.icu&type=tcp": {
-      "exit_ip": "79.182.39.40",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?encryption=none&type=grpc&security=reality&sni=961ec0g.nl13.h1clayd.click&fp=edge&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&sid=6d289ff0f47c0aac&serviceName=7d5abcd7d8a1": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@77.221.157.45:443?type=grpc&security=reality&fp=firefox&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&sid=6d289ff0f47c0aac&sni=961ec0g.nl13.h1clayd.click&serviceName=7d5abcd7d8a1": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&sni=717252g.nl8.h1clayd.click&insecure=0&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "",
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?encryption=none&security=reality&type=grpc&serviceName=7d5abcd7d8a1&mode=gun&sni=961ec0g.nl13.h1clayd.click&fp=edge&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&sid=6d289ff0f47c0aac": {
@@ -1274,19 +1174,14 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?mode=gun&security=reality&encryption=none&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&type=grpc&serviceName=7d5abcd7d8a1&sni=961ec0g.nl13.h1clayd.click&sid=6d289ff0f47c0aac": {
-      "exit_ip": "150.251.143.15",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@77.221.157.45:443?encryption=none&fp=&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&security=reality&serviceName=7d5abcd7d8a1&sid=6d289ff0f47c0aac&sni=961ec0g.nl13.h1clayd.click&type=grpc": {
       "exit_ip": "150.251.143.15",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@188.114.98.0:443?security=tls&type=ws&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&packetEncoding=xudp": {
-      "exit_ip": "104.28.159.11",
-      "exit_cc": "DE",
+    "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.shopify.com:2083?&security=tls&fp=chrome&sni=v2-eh2.pages.dev&type=ws&headerType=none&host=v2-eh2.pages.dev&path=%2F": {
+      "exit_ip": "104.28.166.255",
+      "exit_cc": "US",
       "mbps": 0.0
     },
     "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.shopify.com:2083?fp=chrome&host=v2-eh2.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v2-eh2.pages.dev&type=ws": {
@@ -1294,19 +1189,39 @@
       "exit_cc": "US",
       "mbps": 0.0
     },
+    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@188.114.98.0:443?security=tls&type=ws&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&packetEncoding=xudp": {
+      "exit_ip": "104.28.155.188",
+      "exit_cc": "DE",
+      "mbps": 0.0
+    },
     "vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws&fp=firefox": {
+      "exit_ip": "104.28.159.212",
+      "exit_cc": "DE",
+      "mbps": 0.0
+    },
+    "vless://be03195d-b65a-4e1a-b2b9-a046365b3116@152.234.246.105:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=hzkjm.columbpal.ru&fp=firefox&pbk=pdyae3nJy_oGSKS6bcKDRujDmvcJuu31n6DOkVYvvlw&sid=635d40276db3b2de": {
+      "exit_ip": "2a12:bec4:1b50:69e::2",
+      "exit_cc": "FI",
+      "mbps": 0.0
+    },
+    "vless://be03195d-b65a-4e1a-b2b9-a046365b3116@164.37.206.3:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=vexlum.columbpal.ru&fp=firefox&pbk=ocBBxRqpWdvUTfd6hRdEcOq7TtiHdQi65s5thInXjkw&sid=a503308602b56095": {
+      "exit_ip": "164.37.206.3",
+      "exit_cc": "EE",
+      "mbps": 0.0
+    },
+    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=unsafe": {
       "exit_ip": "104.28.163.88",
       "exit_cc": "DE",
       "mbps": 0.0
     },
     "vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579eefp%3Dunsafe&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws": {
-      "exit_ip": "104.28.162.60",
+      "exit_ip": "104.28.159.19",
       "exit_cc": "DE",
       "mbps": 0.0
     },
-    "vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&packetEncoding=xudp&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=unsafe": {
-      "exit_ip": "104.28.159.212",
-      "exit_cc": "DE",
+    "vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@15d7fft.nl14.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&sid=c71118d9399fb8c2&sni=15d7fft.nl14.hopnode.icu": {
+      "exit_ip": "79.182.39.40",
+      "exit_cc": "NL",
       "mbps": 0.0
     },
     "vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@15d7fft.nl14.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=15d7fft.nl14.hopnode.icu&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&sid=c71118d9399fb8c2&fp=firefox": {
@@ -1319,9 +1234,204 @@
       "exit_cc": "",
       "mbps": 0.0
     },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome&type=grpc&serviceName=204adda7e3da&mode=gun": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?type=grpc&security=reality&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28&fp=chrome&type=grpc&serviceName=204adda7e3da&mode=gun": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.181:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?encryption=none&security=reality&type=grpc&serviceName=204adda7e3da&mode=gun&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.181:443?encryption=none&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.143.239.6:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?encryption=none&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.245:443/?type=grpc&encryption=none&flow=&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&fp=firefox&security=reality&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.2:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.231.73:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=xudp&sni=717252g.nl8.h1clayd.click&fp=firefox&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.231.73:443?type=grpc&security=reality&fp=ios&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?security=reality&sni=717252g.nl8.h1clayd.click&type=grpc&serviceName=204adda7e3da&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.143.239.6:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&mode=gun&serviceName=204adda7e3da&encryption=none": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.245.153.92:443?pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc&fp=ios": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.243:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@201.8.64.253:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@45.86.158.235:443?encryption=none&fp=&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc": {
+      "exit_ip": "150.251.143.15",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@188.114.99.137:443?fp=chrome&host=oracle.585456.xyz&path=%2Foracle-ws&security=tls&sni=oracle.585456.xyz&type=ws": {
+      "exit_ip": "158.101.152.147",
+      "exit_cc": "JP",
+      "mbps": 0.0
+    },
     "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@162.159.135.234:443?fp=chrome&host=vp5.1145678.xyz&path=%2Fservicefp%3Dchrome&security=tls&sni=vp5.1145678.xyz&type=ws": {
-      "exit_ip": "104.28.158.253",
+      "exit_ip": "104.28.166.211",
       "exit_cc": "US",
+      "mbps": 0.0
+    },
+    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.25.0.1:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws": {
+      "exit_ip": "158.101.158.101",
+      "exit_cc": "JP",
+      "mbps": 0.0
+    },
+    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.25.0.1:443?alpn=http%2F1.1&fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws": {
+      "exit_ip": "158.101.158.101",
+      "exit_cc": "JP",
+      "mbps": 0.0
+    },
+    "vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@188.114.99.137:443?fp=firefox&host=oracle.585456.xyz&path=%2Foracle-ws&security=tls&sni=oracle.585456.xyz&type=ws": {
+      "exit_ip": "158.101.152.147",
+      "exit_cc": "JP",
+      "mbps": 0.0
+    },
+    "vless://7af8ad56-33ce-4f3d-ad15-ef32a71d67f7@66.90.106.210:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys&sid=accded3297&sni=dash.syn2.online": {
+      "exit_ip": "50.7.37.34",
+      "exit_cc": "AT",
       "mbps": 0.0
     },
     "vless://7af8ad56-33ce-4f3d-ad15-ef32a71d67f7@66.90.106.210:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys&sid=accded3297&sni=dash.syn2.online&encryption=none": {
@@ -1339,124 +1449,34 @@
       "exit_cc": "AT",
       "mbps": 0.0
     },
+    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.99.137:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws": {
+      "exit_ip": "158.101.158.101",
+      "exit_cc": "JP",
+      "mbps": 0.0
+    },
     "vless://6cf23cdc-8797-473d-9fc6-634a76439cf9@212.16.92.54:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2FuploadFile&host=mother-earth.fyi&packetEncoding=none&alpn=h2&sni=mother-earth.fyi&fp=firefox&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingPlacement%22%3A%22query%22%2C%22xPaddingMethod%22%3A%22tokenish%22%7D": {
       "exit_ip": "104.224.47.17",
       "exit_cc": "DE",
       "mbps": 0.0
     },
     "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@162.159.135.234:8443?fp=chrome&host=vp17.1145678.xyz&path=%2Fclass%2Ftoolfp%3Dchrome&security=tls&sni=vp17.1145678.xyz&type=ws": {
-      "exit_ip": "104.28.158.252",
-      "exit_cc": "US",
-      "mbps": 0.0
-    },
-    "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@162.159.135.234:2083?fp=chrome&host=vp25.1145678.xyz&security=tls&sni=vp25.1145678.xyz&type=ws": {
-      "exit_ip": "104.28.153.181",
+      "exit_ip": "104.28.153.212",
       "exit_cc": "US",
       "mbps": 0.0
     },
     "vless://341832cc-ba98-425b-8225-b3db621a0da3@104.25.0.1:2096?alpn=http%2F1.1&fp=chrome&host=rainfall0705.cc.cd&path=%2F&security=tls&sni=rainfall0705.cc.cd&type=ws": {
-      "exit_ip": "104.28.164.154",
+      "exit_ip": "104.28.166.253",
       "exit_cc": "US",
       "mbps": 0.0
     },
     "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@162.159.135.234:2096?fp=chrome&host=vp8.1145678.xyz&security=tls&sni=vp8.1145678.xyz&type=ws": {
-      "exit_ip": "104.28.164.158",
+      "exit_ip": "104.28.167.162",
       "exit_cc": "US",
       "mbps": 0.0
     },
-    "vless://341832cc-ba98-425b-8225-b3db621a0da3@104.25.0.1:2096?sni=rainfall0705.cc.cd&alpn=http/1.1&type=ws&host=rainfall0705.cc.cd&path=/fp=chrome&security=tls": {
-      "exit_ip": "104.28.158.253",
+    "vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@162.159.135.234:2083?fp=chrome&host=vp25.1145678.xyz&security=tls&sni=vp25.1145678.xyz&type=ws": {
+      "exit_ip": "104.28.164.159",
       "exit_cc": "US",
-      "mbps": 0.0
-    },
-    "vless://341832cc-ba98-425b-8225-b3db621a0da3@104.25.0.1:2096?&security=tls&sni=rainfall0705.cc.cd&type=ws&headerType=none&host=rainfall0705.cc.cd&path=%2Ffp%3Dchromesecurity%3Dtls": {
-      "exit_ip": "104.28.157.243",
-      "exit_cc": "US",
-      "mbps": 0.0
-    },
-    "vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@188.114.99.137:443?fp=chrome&host=oracle.585456.xyz&path=%2Foracle-ws&security=tls&sni=oracle.585456.xyz&type=ws": {
-      "exit_ip": "158.101.152.147",
-      "exit_cc": "JP",
-      "mbps": 0.0
-    },
-    "vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@188.114.99.137:443?fp=firefox&host=oracle.585456.xyz&path=%2Foracle-ws&security=tls&sni=oracle.585456.xyz&type=ws": {
-      "exit_ip": "158.101.152.147",
-      "exit_cc": "JP",
-      "mbps": 0.0
-    },
-    "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.99.137:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws": {
-      "exit_ip": "158.101.158.101",
-      "exit_cc": "JP",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443/?type=tcp&encryption=none&flow=&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&packetEncoding=xudp": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=chrome&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&path=%2F": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=chrome&headerType=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=firefox&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:24449?security=reality&sni=tgnl.blog-forme.ru&fp=qq&pbk=qkwh_hd7pYmvQcABVy4IHMF9l_RtAOqqFqRhkRBVyQI&sid=e114741e080317d4&type=xhttp&path=%2Fv2%2Fnotes%2Fa41a632988f9&mode=auto&encryption=none": {
-      "exit_ip": "94.183.164.96",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:24449?security=reality&sni=tgnl.blog-forme.ru&fp=qq&pbk=qkwh_hd7pYmvQcABVy4IHMF9l_RtAOqqFqRhkRBVyQI&sid=e114741e080317d4&type=xhttp&path=%2Fv2%2Fnotes%2Fa41a632988f9&mode=auto": {
-      "exit_ip": "94.183.164.96",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:24449?encryption=none&type=xhttp&security=reality&path=%2Fv2%2Fnotes%2Fa41a632988f9&host=217.60.27.246&sni=tgnl.blog-forme.ru&fp=qq&pbk=qkwh_hd7pYmvQcABVy4IHMF9l_RtAOqqFqRhkRBVyQI&sid=e114741e080317d4": {
-      "exit_ip": "94.183.164.96",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.27.246:24449?encryption=none&type=xhttp&security=reality&path=/v2/notes/a41a632988f9&host=217.60.27.246&mode=auto&sni=tgnl.blog-forme.ru&fp=qq&pbk=qkwh_hd7pYmvQcABVy4IHMF9l_RtAOqqFqRhkRBVyQI&sid=e114741e080317d4": {
-      "exit_ip": "94.183.164.96",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
-      "mbps": 0.0
-    },
-    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none": {
-      "exit_ip": "206.168.215.180",
-      "exit_cc": "SE",
       "mbps": 0.0
     },
     "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?type=ws&encryption=none&packetEncoding=xudp&security=tls&sni=site.check-looks.space&fp=chrome&path=%2F&host=site.check-looks.space": {
@@ -1469,14 +1489,89 @@
       "exit_cc": "DE",
       "mbps": 0.0
     },
+    "vless://341832cc-ba98-425b-8225-b3db621a0da3@104.25.0.1:2096?&security=tls&sni=rainfall0705.cc.cd&type=ws&headerType=none&host=rainfall0705.cc.cd&path=%2Ffp%3Dchromesecurity%3Dtls": {
+      "exit_ip": "104.28.153.191",
+      "exit_cc": "US",
+      "mbps": 0.0
+    },
     "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws": {
       "exit_ip": "2a01:4f8:c010:24b7::1",
+      "exit_cc": "DE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=chrome&headerType=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443/?type=tcp&encryption=none&flow=&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&packetEncoding=xudp": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=chrome&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&path=%2F": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=firefox&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp": {
+      "exit_ip": "206.168.215.180",
+      "exit_cc": "SE",
+      "mbps": 0.0
+    },
+    "vless://dd2525ab-e5b7-58c4-a9b4-511100000001@172.67.221.237:443?security=tls&sni=xtdp.akaram-5624-cba.workers.dev&type=ws&host=xtdp.akaram-5624-cba.workers.dev&fp=chrome": {
+      "exit_ip": "2602:fc16:2:19c::8e2d",
       "exit_cc": "DE",
       "mbps": 0.0
     },
     "vless://dd2525ab-e5b7-58c4-a9b4-511100000001@172.67.221.237:443?security=tls&type=ws&path=%2F&host=xtdp.akaram-5624-cba.workers.dev&sni=xtdp.akaram-5624-cba.workers.dev&fp=chrome": {
       "exit_ip": "2602:fc16:2:19c::8e2d",
       "exit_cc": "DE",
+      "mbps": 0.0
+    },
+    "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.154:443?security=reality&sni=8d3887t.nl25.h1clayd.shop&type=tcp&host=8d3887t.nl25.h1clayd.shop&path=%2F&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c": {
+      "exit_ip": "79.182.55.37",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.239:443?security=reality&sni=8d3887t.nl25.h1clayd.shop&type=tcp&host=8d3887t.nl25.h1clayd.shop&path=%2F&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c": {
+      "exit_ip": "79.182.55.37",
+      "exit_cc": "NL",
+      "mbps": 0.0
+    },
+    "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.239:443?security=reality&sni=8d3887t.nl25.h1clayd.shop&type=tcp&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c": {
+      "exit_ip": "79.182.55.37",
+      "exit_cc": "NL",
       "mbps": 0.0
     },
     "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f": {
@@ -1489,57 +1584,12 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?encryption=none&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?security=reality&encryption=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sni=5d0319t.nl7.h1clayd.click&sid=361d0dd59c70516f&fp=chrome&type=tcp": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://dd2525ab-e5b7-58c4-a9b4-511100000001@172.67.221.237:443?security=tls&sni=xtdp.akaram-5624-cba.workers.dev&type=ws&host=xtdp.akaram-5624-cba.workers.dev&fp=chrome": {
-      "exit_ip": "2602:fc16:2:19c::8e2d",
-      "exit_cc": "DE",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?security=reality&type=tcp&packetEncoding=xudp&sni=5d0319t.nl7.h1clayd.click&fp=random&sid=361d0dd59c70516f&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&fp=chrome&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?encryption=none&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://e9756df6-c789-416d-b264-6d94035b9e17@196.240.5.28:443?mode=auto&security=tls&fp=firefox&type=xhttp&sni=e9756df6.ferrin.uk": {
-      "exit_ip": "50.7.216.170",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.239:443?security=reality&sni=8d3887t.nl25.h1clayd.shop&type=tcp&host=8d3887t.nl25.h1clayd.shop&path=%2F&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c": {
-      "exit_ip": "79.182.55.37",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.154:443?security=reality&sni=8d3887t.nl25.h1clayd.shop&type=tcp&host=8d3887t.nl25.h1clayd.shop&path=%2F&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c": {
-      "exit_ip": "79.182.55.37",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@84.75.64.239:443?security=reality&sni=8d3887t.nl25.h1clayd.shop&type=tcp&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c": {
-      "exit_ip": "79.182.55.37",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&packetEncoding=xudp&encryption=none": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?security=reality&encryption=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&headerType=none&fp=chrome&type=tcp&sni=5d0319t.nl7.h1clayd.click&sid=361d0dd59c70516f": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
@@ -1549,72 +1599,17 @@
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?&security=reality&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&fp=chrome&sni=5d0319t.nl7.h1clayd.click&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click&path=%2F": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?security=reality&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&fp=chrome&sni=5d0319t.nl7.h1clayd.click&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click&path=%252F&encryption=none": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?security=reality&type=tcp&packetEncoding=xudp&sni=5d0319t.nl7.h1clayd.click&fp=random&sid=361d0dd59c70516f&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "NL",
       "mbps": 0.0
     },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&spx=%2F&type=tcp&fp=chrome": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?&security=reality&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&fp=chrome&sni=5d0319t.nl7.h1clayd.click&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click&path=%252F": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?type=raw&security=reality&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&host=5d0319t.nl7.h1clayd.click": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?encryption=none&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?encryption=none&fp=chrome&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?headerType=none&host=5d0319t.nl7.h1clayd.click&path=%2F&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=ios": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&headerType=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=safari": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "NL",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=5d0319t.nl7.h1clayd.click&fp=firefox&sid=361d0dd59c70516f&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&headerType=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=ios": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?security=reality&type=tcp&sni=5d0319t.nl7.h1clayd.click&path=%2F&host=5d0319t.nl7.h1clayd.click&fp=random&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f": {
-      "exit_ip": "147.45.50.220",
-      "exit_cc": "",
-      "mbps": 0.0
-    },
-    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?headerType=none&host=5d0319t.nl7.h1clayd.click&path=%2F&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp&fp=safari": {
+    "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?encryption=none&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp": {
       "exit_ip": "147.45.50.220",
       "exit_cc": "",
       "mbps": 0.0
