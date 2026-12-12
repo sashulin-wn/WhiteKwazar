@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-12T00:08:29+00:00",
+  "checked_at_utc": "2026-12-12T01:15:09+00:00",
   "sources": [
     "https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/1.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt"
@@ -13,95 +13,95 @@
   "singbox_required_for_lists": true,
   "singbox_broken": false,
   "total_configs": 12115,
-  "source_bytes_downloaded": 5808090,
+  "source_bytes_downloaded": 5808089,
   "source_bytes_limit_per_url": 67108864,
   "source_bytes_limit_total": 268435456,
   "max_configs_limit": 250000,
-  "alive_or_unchecked": 3692,
+  "alive_or_unchecked": 3783,
   "by_method": {
-    "verified": 2561,
-    "tcp_only": 1064,
-    "tcp": 20,
+    "verified": 2664,
+    "tcp_only": 1053,
+    "tcp": 19,
     "unchecked": 47
   },
   "xray_by_protocol": {
     "http": {
-      "dead": 175,
-      "ok": 56
+      "dead": 162,
+      "ok": 54
     },
     "https": {
       "refused": 22
     },
     "hysteria2": {
-      "refused": 134,
-      "dead": 116,
-      "ok": 29
+      "refused": 133,
+      "dead": 115,
+      "ok": 31
     },
     "socks5": {
-      "ok": 50,
-      "dead": 48
+      "ok": 48,
+      "dead": 45
     },
     "ss": {
-      "dead": 82,
-      "ok": 446,
+      "ok": 439,
+      "dead": 89,
       "refused": 44
     },
     "trojan": {
-      "refused": 28,
-      "dead": 198,
-      "ok": 8
+      "refused": 31,
+      "ok": 38,
+      "dead": 168
     },
     "vless": {
-      "refused": 373,
-      "dead": 2360,
-      "ok": 1015
+      "refused": 378,
+      "ok": 1344,
+      "dead": 2008
     },
     "vmess": {
-      "ok": 306,
-      "dead": 161
+      "ok": 339,
+      "dead": 127
     }
   },
   "singbox_by_protocol": {
     "http": {
-      "dead": 179,
-      "ok": 52
+      "dead": 176,
+      "ok": 40
     },
     "https": {
       "ok": 22
     },
     "hysteria2": {
-      "dead": 163,
-      "ok": 116
+      "dead": 165,
+      "ok": 114
     },
     "hysteria": {
       "ok": 12
     },
     "socks5": {
-      "dead": 46,
-      "ok": 52
+      "ok": 47,
+      "dead": 46
     },
     "ss": {
-      "dead": 88,
-      "ok": 476,
+      "ok": 475,
+      "dead": 89,
       "refused": 8
     },
     "trojan": {
-      "refused": 3,
-      "dead": 202,
-      "ok": 26
+      "dead": 201,
+      "ok": 30,
+      "refused": 2
     },
     "vless": {
-      "dead": 1967,
-      "ok": 1161,
-      "refused": 71
+      "dead": 1949,
+      "ok": 1159,
+      "refused": 73
     },
     "tuic": {
       "ok": 5,
       "dead": 4
     },
     "vmess": {
-      "ok": 258,
-      "dead": 194
+      "ok": 251,
+      "dead": 201
     }
   },
   "refuse_fallback_protocols": {
@@ -111,65 +111,65 @@
     "singbox": []
   },
   "files": {
-    "all_txt": 349,
-    "white_checked_txt": 116,
-    "xray_checked_txt": 518,
-    "singbox_checked_txt": 564,
+    "all_txt": 370,
+    "white_checked_txt": 120,
+    "xray_checked_txt": 546,
+    "singbox_checked_txt": 566,
     "all_txt_parts": [
-      226
+      229
     ],
     "xray_checked_parts": [
-      518,
-      16
+      546,
+      77
     ],
     "singbox_checked_parts": [
-      564,
-      46
+      566,
+      55
     ],
-    "ru_servers_txt": 115,
+    "ru_servers_txt": 114,
     "by_protocol": {
-      "http": 51,
+      "http": 40,
       "https": 1,
       "hysteria": 4,
-      "hysteria2": 72,
-      "socks5": 52,
-      "ss": 153,
+      "hysteria2": 70,
+      "socks5": 47,
+      "ss": 154,
       "ssr": 0,
       "trojan": 14,
       "tuic": 0,
-      "vless": 258,
-      "vmess": 61
+      "vless": 261,
+      "vmess": 65
     },
-    "wlunlocker_txt": 70,
+    "wlunlocker_txt": 73,
     "us_ca_share": {
       "all_txt": null,
-      "white_checked_txt": 0.0517,
-      "xray_checked_txt": 0.0985,
-      "singbox_checked_txt": 0.0993,
-      "wlunlocker_txt": 0.1857,
+      "white_checked_txt": 0.05,
+      "xray_checked_txt": 0.0989,
+      "singbox_checked_txt": 0.0989,
+      "wlunlocker_txt": 0.1507,
       "by_protocol": {
-        "http": 0.098,
+        "http": 0.125,
         "https": 0.0,
         "hysteria": 0.25,
-        "hysteria2": 0.1806,
-        "socks5": 0.1346,
-        "ss": 0.1699,
+        "hysteria2": 0.1714,
+        "socks5": 0.1064,
+        "ss": 0.1753,
         "ssr": 0,
         "trojan": 0.2143,
         "tuic": 0,
-        "vless": 0.0736,
-        "vmess": 0.2459
+        "vless": 0.069,
+        "vmess": 0.2462
       }
     },
-    "igareck_black_list": 117,
-    "igareck_white_cidr": 13
+    "igareck_black_list": 137,
+    "igareck_white_cidr": 14
   },
   "all_txt_europe_share": null,
   "all_txt_by_protocol": {
     "hysteria2": 65,
-    "vless": 225,
-    "vmess": 56,
-    "trojan": 3
+    "vless": 231,
+    "vmess": 68,
+    "trojan": 6
   },
   "all_txt_us_ca": null,
   "all_txt_us_ca_share": null,
@@ -229,7 +229,7 @@
     "hysteria2_share": 0.2
   },
   "geo": {
-    "unique_ips": 2410,
+    "unique_ips": 2371,
     "sources": [
       "cf",
       "ipinfo",
@@ -238,17 +238,17 @@
       "geojs"
     ],
     "min_agree": 2,
-    "disputed_sources_total": 694,
+    "disputed_sources_total": 720,
     "geo_strict": true,
     "geo_basis": "exit",
     "city_min_agree": 1,
     "exit_ttl_days": 7,
-    "unanimous": 3209,
-    "exit_ip_differs_from_server_ip": 1449,
-    "labels_filled_from_ip": 2043,
-    "majority": 483,
-    "labels_corrected": 574,
-    "disputed": 871,
+    "unanimous": 3273,
+    "exit_ip_differs_from_server_ip": 1564,
+    "majority": 510,
+    "labels_corrected": 600,
+    "labels_filled_from_ip": 2119,
+    "disputed": 776,
     "no_data": 2
   },
   "wlunlocker_source": {
@@ -266,32 +266,33 @@
     "configs_unique": 997,
     "endpoints_unique": 548,
     "configs_kept": 548,
-    "in_checked_pool": 80,
-    "in_file": 70,
+    "in_checked_pool": 85,
+    "in_file": 73,
     "out_file": "wlunlocker.txt"
   },
-  "tests_dropped_by_ip_limit": 3010,
+  "tests_dropped_by_ip_limit": 3020,
   "speed_filter_active": false,
   "ru_stage": {
-    "ru_servers_after_geo": 125,
+    "ru_servers_after_geo": 124,
     "by_method": {
       "tcp": 1,
-      "verified": 6,
+      "verified": 5,
       "tcp_only": 118
     },
     "by_protocol": {
       "hysteria2": 3,
-      "vless": 120,
+      "socks5": 1,
+      "vless": 118,
       "ss": 1,
       "trojan": 1
     },
-    "in_file": 115
+    "in_file": 114
   },
   "seconds": {
-    "tcp": 125,
-    "cores": 695,
+    "tcp": 126,
+    "cores": 637,
     "geo": 5,
-    "total": 826
+    "total": 767
   },
   "test_urls": [
     "http://www.gstatic.com/generate_204",
@@ -304,10 +305,10 @@
     "singbox_checked": false,
     "dns_resolution_only": true,
     "max_configs_per_ip": 1,
-    "black_list_unique_ips": 117,
-    "white_cidr_unique_ips": 13,
-    "black_list_configs": 117,
-    "white_cidr_configs": 13,
-    "added_to_all_txt": 123
+    "black_list_unique_ips": 137,
+    "white_cidr_unique_ips": 14,
+    "black_list_configs": 137,
+    "white_cidr_configs": 14,
+    "added_to_all_txt": 141
   }
 }
